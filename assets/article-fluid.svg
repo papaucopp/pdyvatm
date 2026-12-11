@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#0f3461"/><stop offset="1" stop-color="#15b8a6"/></linearGradient>
+    <linearGradient id="water" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#8ff6ef"/><stop offset="1" stop-color="#30bfe1"/></linearGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h1200v400H0z"/>
+  <path fill="#94efe8" opacity=".25" d="M0 330Q250 235 520 328t680-10v82H0z"/>
+  <g fill="none" stroke="#b7fff5" opacity=".26"><circle cx="915" cy="195" r="156"/><circle cx="915" cy="195" r="129"/><circle cx="915" cy="195" r="102"/></g>
+  <path fill="url(#water)" d="M854 205q29-14 58-2t65-1l-10 87a12 12 0 0 1-12 11h-78a12 12 0 0 1-12-11z" opacity=".92"/>
+  <path d="m846 128 18 160q1 13 14 13h76q13 0 14-13l18-160z" fill="#e3ffff" fill-opacity=".15" stroke="#e7fffc" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M914 68q-24 29-24 42a24 24 0 1 0 48 0q0-13-24-42z" fill="#c7fff5"/>
+</svg>
