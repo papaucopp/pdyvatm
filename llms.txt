@@ -1,0 +1,33 @@
+# Pusat Dialisis Yayasan Veteran ATM
+
+> Laman rasmi rangkaian pusat hemodialisis di Malaysia untuk orang awam, pesara ATM dan pesara perkhidmatan awam. Laman ini menyenaraikan sembilan cawangan yang sedang beroperasi dan menyediakan panduan untuk memulakan rawatan atau berpindah pusat.
+
+Hubungi HQ di 03-6243 7276 untuk mengesahkan slot, anggaran caj, kelayakan panel, surat jaminan (GL) dan dokumen yang diperlukan. Pengangkutan pergi balik disediakan tertakluk pada ketersediaan dan jadual. Jangan hantar nombor kad pengenalan atau laporan perubatan dalam mesej pertama. Lokasi dalam bahagian “Dalam perancangan” bukan cawangan yang sedang beroperasi.
+
+## Maklumat pesakit
+
+- [Laman utama rasmi](https://pusatdialisisyayasanveteranatm.my/): Pengenalan pusat dan kemudahan.
+- [Mula dialisis](https://pusatdialisisyayasanveteranatm.my/#mula-dialisis): Langkah memilih cawangan dan bertanya tentang slot, caj, panel dan dokumen.
+- [Pindah pusat](https://pusatdialisisyayasanveteranatm.my/#pindah-pusat): Langkah menyemak slot dan menyelaras pertukaran dengan pusat semasa dan cawangan baharu.
+- [Soalan lazim](https://pusatdialisisyayasanveteranatm.my/#faq): Maklumat tentang kos, panel, surat jaminan dan pengangkutan.
+- [Hubungi kami](https://pusatdialisisyayasanveteranatm.my/#contact): Maklumat hubungan rasmi.
+- [WhatsApp HQ](https://wa.me/60362437276): Pertanyaan awal tentang rawatan dan slot.
+
+## Cawangan yang sedang beroperasi
+
+Halaman cawangan menyediakan alamat, pautan peta dan saluran pertanyaan. Hubungi HQ untuk mengesahkan slot sebelum membuat perjalanan.
+
+- [Sunway Batu Caves, Selangor](https://pusatdialisisyayasanveteranatm.my/dialisis/sunway-batu-caves/)
+- [Seri Kembangan, Selangor](https://pusatdialisisyayasanveteranatm.my/dialisis/seri-kembangan/)
+- [Bukit Sentosa, Selangor](https://pusatdialisisyayasanveteranatm.my/dialisis/bukit-sentosa/)
+- [Batang Kali, Selangor](https://pusatdialisisyayasanveteranatm.my/dialisis/batang-kali/)
+- [Bidor, Perak](https://pusatdialisisyayasanveteranatm.my/dialisis/bidor/)
+- [Batu Kurau, Perak](https://pusatdialisisyayasanveteranatm.my/dialisis/batu-kurau/)
+- [Mersing, Johor](https://pusatdialisisyayasanveteranatm.my/dialisis/mersing/)
+- [Muadzam Shah, Pahang](https://pusatdialisisyayasanveteranatm.my/dialisis/muadzam-shah/)
+- [Jempol, Negeri Sembilan](https://pusatdialisisyayasanveteranatm.my/dialisis/jempol/)
+
+## Optional
+
+- [Panduan kesihatan](https://pusatdialisisyayasanveteranatm.my/#knowledge): Bahan bacaan umum dalam bahasa Inggeris, bukan nasihat perubatan individu.
+- [Peta laman](https://pusatdialisisyayasanveteranatm.my/sitemap.xml): Senarai URL rasmi laman utama dan halaman cawangan.
