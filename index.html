@@ -3,9 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pusat Dialisis Yayasan Veteran ATM | Lokasi, Kos &amp; Panel</title>
-    <meta name="description" content="Cari cawangan Pusat Dialisis Yayasan Veteran ATM. Hubungi kami untuk semak slot hemodialisis, anggaran kos, panel dan dokumen yang diperlukan.">
+    <title>Pusat Dialisis Yayasan Veteran ATM | Cawangan, Kos &amp; Panel</title>
+    <meta name="description" content="Cari pusat dialisis di 9 cawangan kami di Selangor, Perak, Johor, Pahang dan Negeri Sembilan. Semak lokasi, slot hemodialisis, anggaran kos dan panel.">
     <link rel="canonical" href="https://pusatdialisisyayasanveteranatm.my/">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ms_MY">
+    <meta property="og:site_name" content="Pusat Dialisis Yayasan Veteran ATM">
+    <meta property="og:title" content="Pusat Dialisis Yayasan Veteran ATM">
+    <meta property="og:description" content="Cari pusat dialisis di 9 cawangan kami di Selangor, Perak, Johor, Pahang dan Negeri Sembilan. Semak lokasi, slot hemodialisis, anggaran kos dan panel.">
+    <meta property="og:url" content="https://pusatdialisisyayasanveteranatm.my/">
+    <meta property="og:image" content="https://i.ibb.co/4nXnVQbK/PHOTO-2026-05-04-16-25-17.jpg">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://pusatdialisisyayasanveteranatm.my/#website","url":"https://pusatdialisisyayasanveteranatm.my/","name":"Pusat Dialisis Yayasan Veteran ATM","alternateName":"PDYVATM","inLanguage":"ms-MY","publisher":{"@id":"https://pusatdialisisyayasanveteranatm.my/#organization"}},{"@type":"Organization","@id":"https://pusatdialisisyayasanveteranatm.my/#organization","name":"Pusat Dialisis Yayasan Veteran ATM","url":"https://pusatdialisisyayasanveteranatm.my/","logo":"https://i.ibb.co/4nXnVQbK/PHOTO-2026-05-04-16-25-17.jpg","contactPoint":{"@type":"ContactPoint","telephone":"+60-3-6243-7276","contactType":"patient enquiries","availableLanguage":"ms","areaServed":"MY"}}]}</script>
     
     <!-- Favicon -->
     <link rel="icon" type="image/jpeg" href="https://i.ibb.co/4nXnVQbK/PHOTO-2026-05-04-16-25-17.jpg">
@@ -43,6 +51,46 @@
         .page-section { display: none; }
         .page-section.active { display: block; animation: fadeIn 0.5s ease-in-out; }
         @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    
+        /* Homepage patient paths and branch/contact layout. */
+        #home{min-height:0;padding-top:6.15rem;padding-bottom:3rem}
+        .pg-hero-grid,.pg-contact-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:1.55rem}
+        .pg-hero-grid{align-items:center}
+        .pg-contact-grid{align-items:start}
+        .pg-copy{text-align:left;min-width:0}
+        .pg-title{color:#102548;font-size:clamp(1.95rem,5.6vw,3.75rem);font-weight:750;letter-spacing:-.035em;line-height:1.12;margin:0 0 1rem;max-width:17ch}
+        .pg-title .text-gradient{background:none;color:#08635b;-webkit-text-fill-color:currentColor}
+        .pg-main-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem;margin:0 0 .85rem;max-width:32rem}
+        .pg-button{display:inline-flex;min-height:3rem;align-items:center;justify-content:center;text-align:center;padding:.58rem .6rem;border:1px solid #102548;border-radius:.85rem;font-weight:700;line-height:1.25}
+        .pg-button-primary{background:#102548;color:#fff}
+        .pg-button-secondary{background:#fff;color:#102548}
+        .pg-summary{color:#475569;font-size:clamp(.98rem,1.45vw,1.17rem);line-height:1.6;max-width:49ch;margin:0 0 .25rem}
+        .pg-quick-actions{display:flex;flex-wrap:wrap;gap:.15rem .95rem}
+        .pg-quick-action{display:inline-flex;min-height:2.75rem;align-items:center;gap:.4rem;color:#08635b;font-weight:700;font-size:.9rem;text-underline-offset:.18em}
+        .pg-quick-action span{text-decoration:underline}
+        .pg-button:focus-visible,.pg-quick-action:focus-visible,.pg-branch-card a:focus-visible,#contact a:focus-visible{outline:3px solid #137c72;outline-offset:3px}
+        .pg-model{width:100%;height:clamp(15.5rem,47vw,27rem);border:3px solid #fff;border-radius:1.25rem;box-shadow:0 12px 26px rgba(16,37,72,.14)}
+        .pg-model iframe{display:block;width:100%;height:100%;border:0}
+        .pg-model-credit{max-width:calc(100% - 2rem);padding:.02rem .35rem;border-radius:.4rem;background:#fff}
+        .pg-section{padding-block:clamp(3rem,6vw,5rem)}
+        .pg-section-heading{margin-bottom:clamp(1.75rem,4vw,3.5rem)}
+        .pg-branch-grid{display:grid;gap:1rem;grid-template-columns:minmax(0,1fr)}
+        .pg-branch-card{padding:1rem 1.125rem}
+        .pg-branch-card [data-intake="branch"],.pg-branch-card a[href^="/dialisis/"]{min-height:2.75rem}
+        .pg-branch-card a[href^="/dialisis/"]{display:flex;align-items:center;margin-top:.2rem}
+        .pg-contact-panel{padding:clamp(1.05rem,4vw,2.3rem)}
+        .pg-contact-methods{display:grid;gap:.65rem}
+        .pg-contact-methods > *{min-width:0}
+        .pg-contact-methods p{overflow-wrap:anywhere}
+        @media(min-width:640px){.pg-branch-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+        @media(min-width:960px){.pg-branch-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+        @media(min-width:1024px){
+            #home{padding-top:8rem;padding-bottom:4.5rem}
+            .pg-hero-grid,.pg-contact-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(2rem,4.4vw,4rem)}
+            .pg-main-actions{display:flex}
+            .pg-button{padding:.75rem 1.25rem}
+            .pg-model{height:clamp(24rem,41vw,32rem);border-radius:1.65rem}
+        }
     </style>
 </head>
 <body class="antialiased selection:bg-brand-teal selection:text-white">
@@ -54,7 +102,7 @@
                 <div class="flex items-center gap-3">
                     <img src="https://i.ibb.co/4nXnVQbK/PHOTO-2026-05-04-16-25-17.jpg" alt="Logo Pusat Dialisis" class="h-10 w-auto object-contain rounded-md shadow-sm">
                     <div>
-                        <h1 class="font-bold text-brand-navy leading-tight">Pusat Dialisis</h1>
+                        <p class="font-bold text-brand-navy leading-tight">Pusat Dialisis</p>
                         <p class="text-xs text-brand-teal font-medium">Yayasan Veteran ATM</p>
                     </div>
                 </div>
@@ -115,39 +163,39 @@
             <div class="absolute inset-0 bg-gradient-to-b from-brand-gray/80 via-transparent to-brand-gray z-0 pointer-events-none"></div>
 
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full hero-content">
-                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
-                    <div class="gsap-hero text-center lg:text-left">
+                <div class="pg-hero-grid">
+                    <div class="gsap-hero pg-copy">
                         <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-brand-light/80 backdrop-blur border border-brand-teal/20 text-brand-teal font-medium text-sm mb-6 shadow-sm">
                             <span class="w-2 h-2 rounded-full bg-brand-teal animate-pulse"></span>
                             Pusat hemodialisis
                         </div>
-                        <h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight mb-5 text-slate-800 leading-[1.15]">
-                            Rawatan dialisis<br/>
+                        <h1 class="pg-title">
+                            Pusat Dialisis<br/>
                             <span class="text-gradient">Yayasan Veteran ATM</span>
                         </h1>
-                        <nav class="flex flex-wrap gap-3 justify-center lg:justify-start mb-6" aria-label="Panduan pesakit" lang="ms">
-                            <a href="#mula-dialisis" class="nav-link anime-btn px-5 py-3 rounded-full bg-brand-navy text-white font-semibold shadow-md">Mula dialisis</a>
-                            <a href="#pindah-pusat" class="nav-link anime-btn px-5 py-3 rounded-full bg-white border border-slate-200 text-brand-navy font-semibold shadow-md">Pindah pusat</a>
+                        <nav class="pg-main-actions" aria-label="Panduan pesakit" lang="ms">
+                            <a href="#mula-dialisis" class="nav-link pg-button pg-button-primary">Mula dialisis</a>
+                            <a href="#pindah-pusat" class="nav-link pg-button pg-button-secondary">Pindah pusat</a>
                         </nav>
-                        <p class="text-lg md:text-xl text-slate-600 mb-8 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        <p class="pg-summary">
                             Kami menyediakan rawatan hemodialisis untuk orang awam, pesara ATM dan penjawat awam. Semak cawangan berdekatan atau hubungi kami tentang slot dan panel.
                         </p>
-                        <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
-                            <a href="https://wa.me/60362437276?text=Salam%2C%20saya%20dari%20laman%20web%20PDYVATM.%20Saya%20nak%20tanya%20tentang%20slot%20dialisis%20dan%20panel." target="_blank" rel="noopener noreferrer" data-intake="hero" class="anime-btn px-8 py-4 rounded-full bg-brand-teal text-white font-semibold shadow-lg shadow-brand-teal/30 flex items-center justify-center gap-3 relative z-20">
+                        <div class="pg-quick-actions">
+                            <a href="https://wa.me/60362437276?text=Salam%2C%20saya%20dari%20laman%20web%20PDYVATM.%20Saya%20nak%20tanya%20tentang%20slot%20dialisis%20dan%20panel." target="_blank" rel="noopener noreferrer" data-intake="hero" class="pg-quick-action">
                                 <i class="ph-fill ph-whatsapp-logo text-xl" aria-hidden="true"></i><span><span lang="ms">Tanya slot dialisis</span></span>
                             </a>
-                            <a href="#branches" data-intake="branch-list" class="nav-link anime-btn px-8 py-4 rounded-full bg-white text-brand-navy border border-slate-200 font-semibold shadow-md flex items-center justify-center gap-3 relative z-20">
+                            <a href="#branches" data-intake="branch-list" class="nav-link pg-quick-action">
                                 <i class="ph-fill ph-map-pin text-xl text-brand-blue" aria-hidden="true"></i><span><span lang="ms">Cari cawangan</span></span>
                             </a>
                         </div>
                     </div>
                     
                     <!-- Sketchfab 3D Embed Section -->
-                    <div class="gsap-hero relative w-full h-[350px] md:h-[450px] lg:h-[550px] rounded-[2rem] overflow-hidden shadow-2xl border-4 border-white bg-slate-100 flex flex-col justify-center items-center group">
+                    <div class="gsap-hero relative pg-model overflow-hidden bg-slate-100 group">
                         <div class="sketchfab-embed-wrapper w-full h-full"> 
                             <iframe title="Model tiga dimensi buah pinggang manusia" class="w-full h-full" frameborder="0" allowfullscreen mozallowfullscreen="true" webkitallowfullscreen="true" allow="autoplay; fullscreen; xr-spatial-tracking" xr-spatial-tracking execution-while-out-of-viewport execution-while-not-rendered web-share src="https://sketchfab.com/models/e1476ceb1e3b4412af5418eee9c5ed08/embed?autospin=1&autostart=1&camera=0&transparent=1&ui_hint=0"> </iframe> 
                         </div>
-                        <div class="absolute bottom-2 right-4 opacity-50 group-hover:opacity-100 transition-opacity">
+                        <div class="absolute bottom-2 right-4 pg-model-credit">
                             <p style="font-size: 10px; font-weight: normal; margin: 0; color: #4A4A4A;"> 
                                 <a href="https://sketchfab.com/3d-models/human-kidney-e1476ceb1e3b4412af5418eee9c5ed08" target="_blank" rel="nofollow" style="font-weight: bold; color: #0d9488;"> Buah pinggang manusia </a> oleh <a href="https://sketchfab.com/neshallads" target="_blank" rel="nofollow" style="font-weight: bold; color: #0d9488;"> neshallads </a>
                             </p>
@@ -394,18 +442,18 @@
         </section>
 
         <!-- Branches Section -->
-        <section id="branches" class="py-24 bg-brand-gray relative">
+        <section id="branches" class="pg-section bg-brand-gray relative">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="text-center mb-16 gsap-reveal">
+                <div class="text-center pg-section-heading gsap-reveal">
                     <h2 class="text-sm font-bold text-brand-teal uppercase tracking-wider mb-2">Rangkaian kami</h2>
-                    <h3 class="text-3xl md:text-4xl font-bold text-slate-800">Cawangan kami</h3>
+                    <h3 class="text-3xl md:text-4xl font-bold text-slate-800">Cari pusat dialisis berhampiran</h3>
                     <div class="w-20 h-1 bg-brand-teal mx-auto mt-6 rounded-full"></div>
                 </div>
 
                 <div class="mb-16">
                     <h4 class="text-xl font-bold text-slate-800 mb-8 border-l-4 border-brand-teal pl-4 gsap-reveal">Sedang beroperasi</h4>
-                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-                        <div class="glass-card p-6 rounded-2xl gsap-reveal flex flex-col h-full">
+                    <div class="pg-branch-grid">
+                        <div class="glass-card pg-branch-card rounded-2xl gsap-reveal flex flex-col h-full">
                             <div class="flex items-center gap-3 mb-4">
                                 <a href="https://maps.app.goo.gl/brYZ9G96GN7sG9UB8" target="_blank" class="w-12 h-12 bg-brand-light rounded-full flex items-center justify-center text-brand-teal shrink-0 hover:bg-brand-teal hover:text-white transition-colors cursor-pointer shadow-sm"><i class="ph-fill ph-map-pin text-2xl"></i></a>
                                 <a href="https://maps.app.goo.gl/brYZ9G96GN7sG9UB8" target="_blank" class="hover:text-brand-teal transition-colors"><h5 class="font-bold text-slate-800 text-lg leading-tight">Sunway Batu Caves</h5></a>
@@ -421,7 +469,7 @@
                             <a href="/dialisis/sunway-batu-caves/" class="mt-2 text-sm font-semibold text-brand-navy underline" lang="ms">Maklumat cawangan Sunway Batu Caves</a>
                         </div>
 
-                        <div class="glass-card p-6 rounded-2xl gsap-reveal flex flex-col h-full" style="transition-delay: 100ms;">
+                        <div class="glass-card pg-branch-card rounded-2xl gsap-reveal flex flex-col h-full" style="transition-delay: 100ms;">
                             <div class="flex items-center gap-3 mb-4">
                                 <a href="https://maps.app.goo.gl/wWuNUW5LizNNQ4KY7" target="_blank" class="w-12 h-12 bg-brand-light rounded-full flex items-center justify-center text-brand-teal shrink-0 hover:bg-brand-teal hover:text-white transition-colors cursor-pointer shadow-sm"><i class="ph-fill ph-map-pin text-2xl"></i></a>
                                 <a href="https://maps.app.goo.gl/wWuNUW5LizNNQ4KY7" target="_blank" class="hover:text-brand-teal transition-colors"><h5 class="font-bold text-slate-800 text-lg leading-tight">Seri Kembangan</h5></a>
@@ -437,7 +485,7 @@
                             <a href="/dialisis/seri-kembangan/" class="mt-2 text-sm font-semibold text-brand-navy underline" lang="ms">Maklumat cawangan Seri Kembangan</a>
                         </div>
 
-                        <div class="glass-card p-6 rounded-2xl gsap-reveal flex flex-col h-full" style="transition-delay: 200ms;">
+                        <div class="glass-card pg-branch-card rounded-2xl gsap-reveal flex flex-col h-full" style="transition-delay: 200ms;">
                             <div class="flex items-center gap-3 mb-4">
                                 <a href="https://maps.app.goo.gl/eUWuLVBDmxz24Y7f9" target="_blank" class="w-12 h-12 bg-brand-light rounded-full flex items-center justify-center text-brand-teal shrink-0 hover:bg-brand-teal hover:text-white transition-colors cursor-pointer shadow-sm"><i class="ph-fill ph-map-pin text-2xl"></i></a>
                                 <a href="https://maps.app.goo.gl/eUWuLVBDmxz24Y7f9" target="_blank" class="hover:text-brand-teal transition-colors"><h5 class="font-bold text-slate-800 text-lg leading-tight">Bukit Sentosa</h5></a>
@@ -453,7 +501,7 @@
                             <a href="/dialisis/bukit-sentosa/" class="mt-2 text-sm font-semibold text-brand-navy underline" lang="ms">Maklumat cawangan Bukit Sentosa</a>
                         </div>
 
-                        <div class="glass-card p-6 rounded-2xl gsap-reveal flex flex-col h-full" style="transition-delay: 300ms;">
+                        <div class="glass-card pg-branch-card rounded-2xl gsap-reveal flex flex-col h-full" style="transition-delay: 300ms;">
                             <div class="flex items-center gap-3 mb-4">
                                 <a href="https://maps.app.goo.gl/STDkL3wgpVYoJWN69" target="_blank" class="w-12 h-12 bg-brand-light rounded-full flex items-center justify-center text-brand-teal shrink-0 hover:bg-brand-teal hover:text-white transition-colors cursor-pointer shadow-sm"><i class="ph-fill ph-map-pin text-2xl"></i></a>
                                 <a href="https://maps.app.goo.gl/STDkL3wgpVYoJWN69" target="_blank" class="hover:text-brand-teal transition-colors"><h5 class="font-bold text-slate-800 text-lg leading-tight">Batang Kali</h5></a>
@@ -469,7 +517,7 @@
                             <a href="/dialisis/batang-kali/" class="mt-2 text-sm font-semibold text-brand-navy underline" lang="ms">Maklumat cawangan Batang Kali</a>
                         </div>
 
-                        <div class="glass-card p-6 rounded-2xl gsap-reveal flex flex-col h-full">
+                        <div class="glass-card pg-branch-card rounded-2xl gsap-reveal flex flex-col h-full">
                             <div class="flex items-center gap-3 mb-4">
                                 <a href="https://maps.app.goo.gl/CFMj2VwBYjtWeBRE6" target="_blank" class="w-12 h-12 bg-brand-light rounded-full flex items-center justify-center text-brand-teal shrink-0 hover:bg-brand-teal hover:text-white transition-colors cursor-pointer shadow-sm"><i class="ph-fill ph-map-pin text-2xl"></i></a>
                                 <a href="https://maps.app.goo.gl/CFMj2VwBYjtWeBRE6" target="_blank" class="hover:text-brand-teal transition-colors"><h5 class="font-bold text-slate-800 text-lg leading-tight">Bidor</h5></a>
@@ -485,7 +533,7 @@
                             <a href="/dialisis/bidor/" class="mt-2 text-sm font-semibold text-brand-navy underline" lang="ms">Maklumat cawangan Bidor</a>
                         </div>
 
-                        <div class="glass-card p-6 rounded-2xl gsap-reveal flex flex-col h-full" style="transition-delay: 100ms;">
+                        <div class="glass-card pg-branch-card rounded-2xl gsap-reveal flex flex-col h-full" style="transition-delay: 100ms;">
                             <div class="flex items-center gap-3 mb-4">
                                 <a href="https://maps.app.goo.gl/PnSB9wAGvL7s96fQ8" target="_blank" class="w-12 h-12 bg-brand-light rounded-full flex items-center justify-center text-brand-teal shrink-0 hover:bg-brand-teal hover:text-white transition-colors cursor-pointer shadow-sm"><i class="ph-fill ph-map-pin text-2xl"></i></a>
                                 <a href="https://maps.app.goo.gl/PnSB9wAGvL7s96fQ8" target="_blank" class="hover:text-brand-teal transition-colors"><h5 class="font-bold text-slate-800 text-lg leading-tight">Batu Kurau</h5></a>
@@ -501,7 +549,7 @@
                             <a href="/dialisis/batu-kurau/" class="mt-2 text-sm font-semibold text-brand-navy underline" lang="ms">Maklumat cawangan Batu Kurau</a>
                         </div>
 
-                        <div class="glass-card p-6 rounded-2xl gsap-reveal flex flex-col h-full" style="transition-delay: 200ms;">
+                        <div class="glass-card pg-branch-card rounded-2xl gsap-reveal flex flex-col h-full" style="transition-delay: 200ms;">
                             <div class="flex items-center gap-3 mb-4">
                                 <a href="https://maps.app.goo.gl/8RbHLSPHJSeLm65DA" target="_blank" class="w-12 h-12 bg-brand-light rounded-full flex items-center justify-center text-brand-teal shrink-0 hover:bg-brand-teal hover:text-white transition-colors cursor-pointer shadow-sm"><i class="ph-fill ph-map-pin text-2xl"></i></a>
                                 <a href="https://maps.app.goo.gl/8RbHLSPHJSeLm65DA" target="_blank" class="hover:text-brand-teal transition-colors"><h5 class="font-bold text-slate-800 text-lg leading-tight">Mersing</h5></a>
@@ -517,7 +565,7 @@
                             <a href="/dialisis/mersing/" class="mt-2 text-sm font-semibold text-brand-navy underline" lang="ms">Maklumat cawangan Mersing</a>
                         </div>
 
-                        <div class="glass-card p-6 rounded-2xl gsap-reveal flex flex-col h-full" style="transition-delay: 300ms;">
+                        <div class="glass-card pg-branch-card rounded-2xl gsap-reveal flex flex-col h-full" style="transition-delay: 300ms;">
                             <div class="flex items-center gap-3 mb-4">
                                 <a href="https://www.google.com/maps/search/?api=1&query=MM+23,+Medan+Mewah,+26700+Muadzam+Shah,+Pahang" target="_blank" class="w-12 h-12 bg-brand-light rounded-full flex items-center justify-center text-brand-teal shrink-0 hover:bg-brand-teal hover:text-white transition-colors cursor-pointer shadow-sm"><i class="ph-fill ph-map-pin text-2xl"></i></a>
                                 <a href="https://www.google.com/maps/search/?api=1&query=MM+23,+Medan+Mewah,+26700+Muadzam+Shah,+Pahang" target="_blank" class="hover:text-brand-teal transition-colors"><h5 class="font-bold text-slate-800 text-lg leading-tight">Muadzam Shah</h5></a>
@@ -533,7 +581,7 @@
                             <a href="/dialisis/muadzam-shah/" class="mt-2 text-sm font-semibold text-brand-navy underline" lang="ms">Maklumat cawangan Muadzam Shah</a>
                         </div>
 
-                        <div class="glass-card p-6 rounded-2xl gsap-reveal flex flex-col h-full">
+                        <div class="glass-card pg-branch-card rounded-2xl gsap-reveal flex flex-col h-full">
                             <div class="flex items-center gap-3 mb-4">
                                 <a href="https://www.google.com/maps/search/?api=1&amp;query=No.+1,+Jalan+Delima,+Felda+Jaya+Selatan+Raja+Alias,+72120+Bandar+Seri+Jempol,+Negeri+Sembilan" target="_blank" class="w-12 h-12 bg-brand-light rounded-full flex items-center justify-center text-brand-teal shrink-0 hover:bg-brand-teal hover:text-white transition-colors cursor-pointer shadow-sm"><i class="ph-fill ph-map-pin text-2xl"></i></a>
                                 <a href="https://www.google.com/maps/search/?api=1&amp;query=No.+1,+Jalan+Delima,+Felda+Jaya+Selatan+Raja+Alias,+72120+Bandar+Seri+Jempol,+Negeri+Sembilan" target="_blank" class="hover:text-brand-teal transition-colors"><h5 class="font-bold text-slate-800 text-lg leading-tight">Jempol</h5></a>
@@ -730,9 +778,9 @@
         </section>
 
         <!-- 6. Contact Section -->
-        <section id="contact" class="py-24 bg-brand-navy relative">
+        <section id="contact" class="pg-section bg-brand-navy relative">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-                <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+                <div class="pg-contact-grid">
                     <div class="gsap-reveal text-white">
                         <h2 class="text-sm font-bold text-brand-teal uppercase tracking-wider mb-2">Pertanyaan dan bantuan</h2>
                         <h3 class="text-3xl md:text-4xl font-bold mb-6">Hubungi kami</h3>
@@ -740,7 +788,7 @@
                             Hubungi kami untuk pertanyaan tentang rawatan dialisis, permohonan panel, tajaan pesakit atau kerjasama.
                         </p>
                         
-                        <div class="space-y-6 mb-10">
+                        <div class="pg-contact-methods">
                             <div class="flex items-center gap-4 p-4 rounded-2xl bg-white/10 border border-white/10 backdrop-blur-md">
                                 <div class="w-12 h-12 bg-brand-teal text-white rounded-xl flex items-center justify-center">
                                     <i class="ph-fill ph-phone-call text-2xl"></i>
@@ -771,7 +819,7 @@
                         </div>
                     </div>
 
-                    <div class="gsap-reveal glass-panel p-8 md:p-10 rounded-3xl border border-slate-200 bg-white">
+                    <div class="gsap-reveal glass-panel pg-contact-panel rounded-3xl border border-slate-200 bg-white">
                         <h4 class="text-xl font-bold text-slate-800 mb-3" lang="ms">Tanya tentang rawatan dialisis </h4>
                         <p class="text-slate-700 mb-3" lang="ms">Untuk rawatan baharu atau pindah pusat, tanya kami tentang cawangan, slot, panel dan dokumen yang diperlukan. Pasukan kami akan semak ketersediaan dan kelayakan.</p>
                         <div class="space-y-3">
